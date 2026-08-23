@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-FUVA940219HCLNLL02
+FUVA940219HCLNLL02
